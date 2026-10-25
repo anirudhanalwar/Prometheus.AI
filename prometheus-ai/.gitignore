@@ -21,6 +21,9 @@ backend/venv
 **/__pycache__/
 *.pyc
 
+# Scrapped crop-retrain experiment — kept locally only, not production
+backend/pitch_vision_training/experiment1/
+
 # Bulk reference data (read from disk by the backend, not shipped in the app)
 archive (1)/
 archive (2)/
