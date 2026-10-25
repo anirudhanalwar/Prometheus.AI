@@ -12,6 +12,22 @@ dist
 dist-ssr
 *.local
 
+# Frontend secrets (Firebase config, API keys)
+.env
+
+# Backend (Python/FastAPI)
+backend/.env
+backend/venv
+**/__pycache__/
+*.pyc
+
+# Bulk reference data (read from disk by the backend, not shipped in the app)
+archive (1)/
+archive (2)/
+
+# Large dataset file, exceeds GitHub's 100MB limit — kept local only
+public/IPL.csv
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

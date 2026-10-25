@@ -1,0 +1,58 @@
+match_id,date,season,team1,team1_runs,team1_wickets,team2,team2_runs,team2_wickets,toss_winner,toss_decision,match_won_by,win_outcome
+829707,2015-04-09,2015,Chennai Super Kings,150,7,Delhi Daredevils,149,9,Delhi Daredevils,field,Chennai Super Kings,1 runs
+829711,2015-04-11,2015,Chennai Super Kings,209,4,Sunrisers Hyderabad,164,6,Chennai Super Kings,bat,Chennai Super Kings,45 runs
+829753,2015-04-25,2015,Chennai Super Kings,192,3,Kings XI Punjab,95,9,Chennai Super Kings,bat,Chennai Super Kings,97 runs
+829765,2015-04-28,2015,Chennai Super Kings,134,6,Kolkata Knight Riders,132,9,Kolkata Knight Riders,field,Chennai Super Kings,2 runs
+829779,2015-05-04,2015,Chennai Super Kings,148,9,Royal Challengers Bangalore,124,10,Chennai Super Kings,bat,Chennai Super Kings,24 runs
+829789,2015-05-08,2015,Chennai Super Kings,158,5,Mumbai Indians,159,4,Chennai Super Kings,bat,Mumbai Indians,6 wickets
+829797,2015-05-10,2015,Chennai Super Kings,157,5,Rajasthan Royals,145,9,Chennai Super Kings,bat,Chennai Super Kings,12 runs
+1136565,2018-04-10,2018,Kolkata Knight Riders,202,6,Chennai Super Kings,205,5,Chennai Super Kings,field,Chennai Super Kings,5 wickets
+1175356,2019-03-23,2019,Royal Challengers Bangalore,70,10,Chennai Super Kings,71,3,Chennai Super Kings,field,Chennai Super Kings,7 wickets
+1175367,2019-03-31,2019,Chennai Super Kings,175,5,Rajasthan Royals,167,8,Rajasthan Royals,field,Chennai Super Kings,8 runs
+1178393,2019-04-06,2019,Chennai Super Kings,160,3,Kings XI Punjab,138,5,Chennai Super Kings,bat,Chennai Super Kings,22 runs
+1178398,2019-04-09,2019,Kolkata Knight Riders,108,9,Chennai Super Kings,111,3,Chennai Super Kings,field,Chennai Super Kings,7 wickets
+1178416,2019-04-23,2019,Sunrisers Hyderabad,175,3,Chennai Super Kings,176,4,Chennai Super Kings,field,Chennai Super Kings,6 wickets
+1178419,2019-04-26,2019,Mumbai Indians,155,4,Chennai Super Kings,109,10,Chennai Super Kings,field,Mumbai Indians,46 runs
+1178425,2019-05-01,2019,Chennai Super Kings,179,4,Delhi Capitals,99,10,Delhi Capitals,field,Chennai Super Kings,80 runs
+1181764,2019-05-07,2019,Chennai Super Kings,131,4,Mumbai Indians,132,4,Chennai Super Kings,bat,Mumbai Indians,6 wickets
+1254058,2021-04-09,2021,Mumbai Indians,159,9,Royal Challengers Bangalore,160,8,Royal Challengers Bangalore,field,Royal Challengers Bangalore,2 wickets
+1254060,2021-04-11,2021,Kolkata Knight Riders,187,6,Sunrisers Hyderabad,177,5,Sunrisers Hyderabad,field,Kolkata Knight Riders,10 runs
+1254062,2021-04-13,2021,Mumbai Indians,152,10,Kolkata Knight Riders,142,7,Kolkata Knight Riders,field,Mumbai Indians,10 runs
+1254063,2021-04-14,2021,Royal Challengers Bangalore,149,8,Sunrisers Hyderabad,143,9,Sunrisers Hyderabad,field,Royal Challengers Bangalore,6 runs
+1254066,2021-04-17,2021,Mumbai Indians,150,5,Sunrisers Hyderabad,137,10,Mumbai Indians,bat,Mumbai Indians,13 runs
+1254067,2021-04-18,2021,Royal Challengers Bangalore,204,4,Kolkata Knight Riders,166,8,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,38 runs
+1254070,2021-04-20,2021,Mumbai Indians,137,9,Delhi Capitals,138,4,Mumbai Indians,bat,Delhi Capitals,6 wickets
+1254071,2021-04-21,2021,Punjab Kings,120,10,Sunrisers Hyderabad,121,1,Punjab Kings,bat,Sunrisers Hyderabad,9 wickets
+1254074,2021-04-23,2021,Mumbai Indians,131,6,Punjab Kings,132,1,Punjab Kings,field,Punjab Kings,9 wickets
+1254077,2021-04-25,2021,Delhi Capitals,159,4,Sunrisers Hyderabad,159,7,Delhi Capitals,bat,Unknown,
+1359480,2023-04-03,2023,Chennai Super Kings,217,7,Lucknow Super Giants,205,7,Lucknow Super Giants,field,Chennai Super Kings,12 runs
+1359491,2023-04-12,2023,Rajasthan Royals,175,8,Chennai Super Kings,172,6,Chennai Super Kings,field,Rajasthan Royals,3 runs
+1359503,2023-04-21,2023,Sunrisers Hyderabad,134,7,Chennai Super Kings,138,3,Chennai Super Kings,field,Chennai Super Kings,7 wickets
+1359515,2023-04-30,2023,Chennai Super Kings,200,4,Punjab Kings,201,6,Chennai Super Kings,bat,Punjab Kings,4 wickets
+1359523,2023-05-06,2023,Mumbai Indians,139,8,Chennai Super Kings,140,4,Chennai Super Kings,field,Chennai Super Kings,6 wickets
+1359529,2023-05-10,2023,Chennai Super Kings,167,8,Delhi Capitals,140,8,Chennai Super Kings,bat,Chennai Super Kings,27 runs
+1359535,2023-05-14,2023,Chennai Super Kings,144,6,Kolkata Knight Riders,147,4,Chennai Super Kings,bat,Kolkata Knight Riders,6 wickets
+1370350,2023-05-23,2023,Chennai Super Kings,172,7,Gujarat Titans,157,10,Gujarat Titans,field,Chennai Super Kings,15 runs
+1370351,2023-05-24,2023,Mumbai Indians,182,8,Lucknow Super Giants,101,10,Mumbai Indians,bat,Mumbai Indians,81 runs
+1422119,2024-03-22,2024,Royal Challengers Bengaluru,173,6,Chennai Super Kings,176,4,Royal Challengers Bengaluru,bat,Chennai Super Kings,6 wickets
+1422125,2024-03-26,2024,Chennai Super Kings,206,6,Gujarat Titans,143,8,Gujarat Titans,field,Chennai Super Kings,63 runs
+1426260,2024-04-08,2024,Kolkata Knight Riders,137,9,Chennai Super Kings,141,3,Chennai Super Kings,field,Chennai Super Kings,7 wickets
+1426277,2024-04-23,2024,Chennai Super Kings,210,4,Lucknow Super Giants,213,4,Lucknow Super Giants,field,Lucknow Super Giants,6 wickets
+1426284,2024-04-28,2024,Chennai Super Kings,212,3,Sunrisers Hyderabad,134,10,Sunrisers Hyderabad,field,Chennai Super Kings,78 runs
+1426287,2024-05-01,2024,Chennai Super Kings,162,7,Punjab Kings,163,3,Punjab Kings,field,Punjab Kings,7 wickets
+1426299,2024-05-12,2024,Rajasthan Royals,141,5,Chennai Super Kings,145,5,Rajasthan Royals,bat,Chennai Super Kings,5 wickets
+1426311,2024-05-24,2024,Sunrisers Hyderabad,175,9,Rajasthan Royals,139,7,Rajasthan Royals,field,Sunrisers Hyderabad,36 runs
+1426312,2024-05-26,2024,Sunrisers Hyderabad,113,10,Kolkata Knight Riders,114,2,Sunrisers Hyderabad,bat,Kolkata Knight Riders,8 wickets
+1473440,2025-03-23,2025,Mumbai Indians,155,9,Chennai Super Kings,158,6,Chennai Super Kings,field,Chennai Super Kings,4 wickets
+1473445,2025-03-28,2025,Royal Challengers Bengaluru,196,7,Chennai Super Kings,146,8,Chennai Super Kings,field,Royal Challengers Bengaluru,50 runs
+1473454,2025-04-05,2025,Delhi Capitals,183,6,Chennai Super Kings,158,5,Delhi Capitals,bat,Delhi Capitals,25 runs
+1473462,2025-04-11,2025,Chennai Super Kings,103,9,Kolkata Knight Riders,107,2,Kolkata Knight Riders,field,Kolkata Knight Riders,8 wickets
+1473480,2025-04-25,2025,Chennai Super Kings,154,10,Sunrisers Hyderabad,155,5,Sunrisers Hyderabad,field,Sunrisers Hyderabad,5 wickets
+1473486,2025-04-30,2025,Chennai Super Kings,190,10,Punjab Kings,194,6,Punjab Kings,field,Punjab Kings,4 wickets
+1527680,2026-04-03,2026,Chennai Super Kings,209,5,Punjab Kings,210,5,Punjab Kings,field,Punjab Kings,5 wickets
+1527691,2026-04-11,2026,Chennai Super Kings,212,2,Delhi Capitals,189,10,Delhi Capitals,field,Chennai Super Kings,23 runs
+1529265,2026-04-14,2026,Chennai Super Kings,192,5,Kolkata Knight Riders,160,7,Kolkata Knight Riders,field,Chennai Super Kings,32 runs
+1529280,2026-04-26,2026,Chennai Super Kings,158,7,Gujarat Titans,162,2,Gujarat Titans,field,Gujarat Titans,8 wickets
+1529287,2026-05-02,2026,Mumbai Indians,159,7,Chennai Super Kings,160,2,Mumbai Indians,bat,Chennai Super Kings,8 wickets
+1529296,2026-05-10,2026,Lucknow Super Giants,203,8,Chennai Super Kings,208,5,Chennai Super Kings,field,Chennai Super Kings,5 wickets
+1529306,2026-05-18,2026,Chennai Super Kings,180,7,Sunrisers Hyderabad,181,5,Chennai Super Kings,bat,Sunrisers Hyderabad,5 wickets

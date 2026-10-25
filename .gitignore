@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+
+# Redundant download artifact — already extracted into
+# prometheus-ai/backend/pitch_vision_training/data/pitch_detection/
+cricket pitch.v2i.yolov8.zip
+
+# Stray YOLO val() output (ran from repo root without a project= path) —
+# duplicates what's already under prometheus-ai/backend/.../runs/
+/runs/
