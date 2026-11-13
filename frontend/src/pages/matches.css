@@ -1,0 +1,260 @@
+.mc-page {
+  padding: 28px 32px 60px;
+  color: #ffffff;
+}
+
+.mc-page-head {
+  display: flex;
+  align-items: center;
+  gap: 14px 20px;
+  flex-wrap: wrap;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #1f1f1f;
+}
+
+.mc-heading {
+  flex: 0 0 auto;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  margin-right: 4px;
+}
+
+.mc-search {
+  flex: 1 1 220px;
+  width: auto;
+  max-width: 320px;
+  background-color: #0d0d0d;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 999px;
+  padding: 9px 16px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.mc-search::placeholder {
+  color: #666666;
+}
+
+.mc-search:focus {
+  border-color: #ffffff;
+}
+
+.mc-actions {
+  flex: 0 0 auto;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mc-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  background-color: #0d0d0d;
+  border: 1px solid #262626;
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.mc-btn {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #555555;
+  border-radius: 999px;
+  padding: 9px 16px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mc-btn:hover {
+  border-color: #ffffff;
+}
+
+.mc-btn-ghost {
+  border: none;
+  color: #bbbbbb;
+  padding: 7px 14px;
+}
+
+.mc-btn-ghost:hover {
+  border: none;
+  color: #ffffff;
+  background-color: #1a1a1a;
+}
+
+.mc-btn-cta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #ef4444;
+  color: #ffffff;
+  border-color: #ef4444;
+  box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.25);
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mc-btn-cta:hover {
+  background-color: #dc2626;
+  border-color: #dc2626;
+  box-shadow: 0 0 0 5px rgba(239, 68, 68, 0.16);
+}
+
+.mc-btn-cta-icon {
+  font-size: 12px;
+  line-height: 1;
+}
+
+.mc-empty {
+  color: #888888;
+  font-size: 14px;
+  padding: 40px 4px;
+  text-align: center;
+}
+
+.mc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.mc-card {
+  background-color: #0a0a0a;
+  border: 1px solid #262626;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  cursor: pointer;
+}
+
+.mc-card:hover {
+  border-color: #555555;
+}
+
+.mc-card:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.mc-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mc-card-date {
+  font-size: 11px;
+  color: #888888;
+}
+
+.mc-card-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #ef4444;
+  background-color: rgba(239, 68, 68, 0.08);
+  border: 1px solid #ef4444;
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+.mc-card-team-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mc-card-crest {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  font-size: 11px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.mc-card-crest-muted {
+  opacity: 0.6;
+}
+
+.mc-card-team-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mc-card-team-score {
+  font-size: 17px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.mc-card-team-score-muted {
+  font-size: 12px;
+  font-weight: 600;
+  color: #777777;
+}
+
+.mc-card-result {
+  font-size: 12px;
+  color: #999999;
+  line-height: 1.4;
+  padding-top: 10px;
+  border-top: 1px solid #1f1f1f;
+}
+
+@media (max-width: 640px) {
+  .mc-page-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mc-heading {
+    margin-right: 0;
+  }
+
+  .mc-search {
+    max-width: 100%;
+  }
+
+  .mc-actions {
+    margin-left: 0;
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .mc-page {
+    padding: 20px 16px 40px;
+  }
+
+  .mc-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .mc-actions-group {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,77 @@
+.admin-gate {
+  height: 100vh;
+  width: 100vw;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.admin-gate * {
+  box-sizing: border-box;
+}
+
+.admin-gate-card {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #0d0d0d;
+  border: 1px solid #262626;
+  border-radius: 14px;
+  padding: 32px 28px;
+  font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.admin-gate-brand {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  color: #ef4444;
+}
+
+.admin-gate-heading {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 10px;
+}
+
+.admin-gate-input {
+  background-color: #141414;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.admin-gate-input:focus {
+  border-color: #ef4444;
+}
+
+.admin-gate-error {
+  font-size: 12px;
+  color: #ff6b6b;
+  margin: 0;
+}
+
+.admin-gate-btn {
+  margin-top: 6px;
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-gate-btn:hover {
+  background-color: #dc2626;
+}

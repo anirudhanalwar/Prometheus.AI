@@ -1,0 +1,477 @@
+match_id,tournament,format,over,batting_team,bowling_team,batsman,bowler,runs,is_boundary,is_six,is_wicket,dismissal_type,commentary_raw,source
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,4,True,False,False,,"aggression first up! Floated on off stump, shimmies down the wicket, and slogged over mid on's head
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,1,False,False,False,,"full on off stump, driven down the ground to cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Kamran Akmal,Mohammad Nawaz,0,False,False,True,bowled,"<b>The bails are dislodged, but what's happened here?</b> No one really knows. Sarfraz and Nawaz are celebrating though. Good-length ball on off stump and zipping straight through. Akmal's beaten for pace, and yes, the ball brushes past the outside of off stump. Goes for a golden duck
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,0,False,False,False,,"full on leg stump, and Smith misses his front-foot defense. Hits his front pad, but would've gone down leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,1,False,False,False,,"full on off stump, makes room opening his stance, and tapped to mid off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,0,False,False,False,,"fuller ball to end the over. Pitches on off stump, and straightens. Forces the batsman to go deep, and defend
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,0,False,False,False,,"full on off stump, bunted back down the ground with minimal footwork
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,2,False,False,False,,"slashes hard at it, but over cover point! Risky, but lands just beyond the fielder. Full outside off, and gave it a wild heave. Not the best of connections from DR
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,0,False,False,False,,"full on off stump, driven hard down the ground, but only to mid off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,0,False,False,False,,"<b>cuts him in half!</b> Good length on off stump, and tails inwards. Goes between his bat and pad, and through to the keeper. Dips as it goes to Sarfraz. Could've easily taken the top of off stump. Beautiful delivery
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,0,False,False,False,,"back of a length just outside off, stands tall and blocks off the back foot
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,1,False,False,False,,"good length outside off, tries to pull, but the ball does rise high enough. Bottom-edges his leg-side shot towards square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,0,False,False,False,,"full on off stump, prods forward and defends back to Nawaz
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,0,False,False,False,,"full on middle stump, angles inwards, but Smith's up to the challenge. Defended
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,2,False,False,False,,"full on off stump, big wind up from Smith and slogged towards the leg side. Smacked over midwicket, but doesn't have the legs to go all the way
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,0,False,False,False,,"full on middle stump, big stride forward and defended towards the off side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,4,True,False,False,,"full on off stump, another wild heave from Smith this time. Just about enough behind that slog to take it over mid off. Couple of bounces and into the boundary. On another day, he would've holed out to the fielder
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,0,False,False,False,,"big appeal for lbw, but the umpire's not interested. Full on middle and Smith misses the sweep. Hits his front leg, but would've gone down the leg side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Anwar Ali,0,False,False,False,,"full just outside off, takes a few steps down the ground tapped to mid off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Anwar Ali,1,False,False,False,,"back of a length outside off, stands tall and punches off the back foot to point. They scamper across
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,1,False,False,False,,"back of a length outside off, flat-batted back past the bowler to mid on. The fielder races to his left and intercepts
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Anwar Ali,1,False,False,False,,"slower ball on middle stump, deceives the batsman, who misses the leg-side flick. Hits his pad and through to point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,0,False,False,False,,"good length on middle stump, slower ball again and Smith plays at it with hard hands. Can only mistime it back towards the non-striker
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Anwar Ali,1,False,False,False,,"another slower ball to end the over. Big wind up from Smith, but can't connect well with that slog. Mistimed towards midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,1,False,False,False,,"full on off stump, pushed towards the leg side, but no chance of a run
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,1,False,False,False,,"good length on middle stump, stays on the back foot and flicked towards square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,0,False,False,False,,"good length on middle and leg, can only punch it back to Nawaz. Cramped for space
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,6,True,True,False,,"good length on off stump, backs away towards the leg side and that's enough room for him to free his arms. Pulled over cow corner! Punished for bowling just a bit short
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,6,True,True,False,,"<b>two in a row!</b> Fuller ball on middle stump, but Smith predicted that length. Huge stride forward and muscled over the bowler's head. Falls 10 metres over the boundary
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Mohammad Nawaz,0,False,False,False,,"full on middle and leg, slightly flatter this time. Defended towards cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Ben Laughlin,1,False,False,False,,"good length on middle stump, uses his wrists to flick off his hips to the man deep on the leg side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Ben Laughlin,1,False,False,False,,"good length on off stump, opens his bat's face and pokes it towards point. Slight misfield by the man there
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Ben Laughlin,1,False,False,False,,"good length outside off, plays the late cut this time. Runs it down to third man for a walking single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Ben Laughlin,0,False,False,False,,"full just outside off, but it's the offcutter this time. Angles away from Smith after pitching. He tried to muscle this over the bowler's head, but can't connect at all
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Ben Laughlin,1,False,False,False,,"yorker on middle stump. Does well to get his front foot out of the way and squeeze it towards cover point. Quick!
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Ben Laughlin,0,False,False,False,,"play-and-a-miss to end the Powerplay. Good length on off stump and Hafeez came charging down the ground. Tries to drag it towards the leg side, but the ball goes under his bat. Just about misses the top of middle stump
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Hassan Khan,6,True,True,False,,"tossed up outside off, Smith tries to slog it over Hassan, and just about manages to get enough behind it. Toe ends it, but powerfully played. Those big arms allow it to fall beyond the long-off boundary
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Hassan Khan,6,True,True,False,,"<b>slapped!</b> Tossed up slightly wider outside off, but Smith's up to the challenge. Down on one knee and slog-sweeped over cow corner. He's on a roll!
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Hassan Khan,1,False,False,False,,"drops his length now. Good length wide outside off, Smith goes deep and punches to mid on
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Hassan Khan,0,False,False,False,,"good length on middle stump, makes some room towards the leg side and punched towards cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Hassan Khan,1,False,False,False,,"full on off stump, angling inwards and driven past the bowler's left
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Hassan Khan,1,False,False,False,,"back of a length outside off, mistimes his back-foot punch to long on. He'll keep strike
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Rahat Ali,1,False,False,False,,"full outside off, driven with the bat's open face past cover. Starts off with a slower ball
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Rahat Ali,0,False,False,False,,"good length on leg stumps, can't flick it towards the leg side. Hits him high on the front leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Rahat Ali,1,False,False,False,,"good length on middle stump, inside-edges his back-foot punch towards square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Rahat Ali,1,False,False,False,,"full on leg stump, comfortably clipped off his toes to fine leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Rahat Ali,0,False,False,False,,"short outside leg stump, and soars over his head. No call from either umpire and Hafeez has some words to say
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Rahat Ali,0,False,False,False,,"good length on middle stump, angling across his body as he tries to slash hard at it. Goes just past the outside of his bat and through to Sarfraz. That's also the <b>fifty partnership</b>
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Shane Watson,6,True,True,False,,"good length on middle stump, and pulled furiously over cow corner! Nawaz the man in the deep, but he has no chance. Flew off the bat! Phew
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Dwayne Smith,Shane Watson,0,False,False,True,caught,"full outside off, driven uppishly, but comes off the bat's top half. Soft catch at cover. Misses out on the half century
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,0,False,False,False,,"good length just outside off stump, prods forward and taps it towards cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,0,False,False,False,,"full on middle stump, angling into him, flicked off his pads to midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,0,False,False,False,,"back of a length outside off, and it's a slower ball. Goes over Wessels' shoulders and through to Sarfraz
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,0,False,False,False,,"full on off stump, angles into the batsman. Turned off his pads towards square leg on this occasion
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Rahat Ali,6,True,True,False,,"full on off stump, and angling across. Driven inside out over mid off, and lands just inside the long-off boundary. Full swing of the bat, and nothing else really. Excellent from the prof
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Rahat Ali,1,False,False,False,,"good length on middle stump, tiptoes and turns it off his hips to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,4,True,False,False,,"full outside off stump, walks across towards the off side and driven to cover point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,0,False,False,False,,"outswinging yorker on middle and off. Dug back to mid off, but the non-striker wants the run. Mix-up, but he's quick to turn back. Could've been close
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,1,False,False,False,,"good length on middle stump, nudged off his pads to square leg. Wessels wants the second, but Hafeez says no
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Rahat Ali,1,False,False,False,,"short on middle stump, goes onto the back foot, and swivels to deep midwicket. Only a single for that beautiful looking shot
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,1,False,False,False,,"drifting in short on middle, he makes room and punches this to sweeper cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Mohammad Nawaz,1,False,False,False,,"turns this from middle and leg towards square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,0,False,False,False,,"leading edge, nearly lobbed back to the bowler. Nawaz crashes into the non-striker as he runs to his right to try and take that
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,6,True,True,False,,"steps out and launches this hit over long-on. Didn't get to the pitch of the delivery but went through with the stroke. Mishit to be honest, but somehow he's lucky to see this sail over.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,4,True,False,False,,"crunching cut shot. Too short, he rocks back, makes room to open up the off side and gives this a trash. The length was a result of the batsman stepping out off the previous delivery. Poor effort from Rahat at deep point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Mohammad Nawaz,1,False,False,False,,"turns this into the leg side as they scamper a legbye
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Ben Laughlin,1,False,False,False,,"hint of width outside off, steers this down to square third man
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Ben Laughlin,1,False,False,False,,"gentle little dab into the off side, they scamper even as the throw comes in from point to the bowler's end
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Mohammad Hafeez,Ben Laughlin,0,False,False,True,caught,"looks to hoick this but can only hit it as far as Shane Watson at midwicket. Watto nearly dropped that. Somehow recovered to take it on the second attempt.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Khushdil Shah,Ben Laughlin,0,False,False,False,,"uppish but straight to mid-off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Khushdil Shah,Ben Laughlin,1,False,False,False,,"swivels back and pulls this short ball into the gap at deep backward square leg, the non-striker was halfway down the pitch for the second when he was sent back
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Ben Laughlin,0,False,False,False,,"short ball that gets stuck into the pitch, was through with the pull early. This hits him on the body.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Khushdil Shah,Shane Watson,0,False,False,False,,"floats this full on middle and leg, turned to midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Khushdil Shah,Shane Watson,1,False,False,False,,"length on middle and leg, tucked towards deep backward square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,1,False,False,False,,"cleverly done. Walks across to pull but ends up dabbing this down to third man as he sees Watson bang this short ball way outside off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Khushdil Shah,Shane Watson,1,False,False,False,,"steers this away-going length ball down to square third man
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,1,False,False,False,,"too full on the pads, he walks across the stumps and whips this to deep square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Khushdil Shah,Shane Watson,1,False,False,False,,"sashays down the pitch and then carves this full delivery to Rahat at deep point. This just flew off the blade
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Khushdil Shah,Rahat Ali,0,False,False,True,caught,"flies off the edge to backward point. Done in by the extra pace and bounce. This just took off to hit the top part of the bat as Khushdil tried to defend. Initially looked to pull but got done in by the surface.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Liam Dawson,Rahat Ali,0,False,False,False,,"stands tall and punch this to point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Liam Dawson,Rahat Ali,0,False,False,False,,"slower length ball on the pads, tucked to midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Liam Dawson,Rahat Ali,1,False,False,False,,"gets into position quickly and pulls this short ball to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,1,False,False,False,,"gets the direction completely wrong. Ends up spraying this way down leg, good take by the keeper.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,2,False,False,False,,"stands tall and whips this into the gap at deep backward square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,0,False,False,False,,"awkward bounce. Looks to get on top of it and help it down to third man but is cramped for room. Beaten.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Liam Dawson,Shane Watson,1,False,False,False,,"smashed one bounce to wide mid-off. Didn't get the elevation he would've liked.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,1,False,False,False,,"slower and fuller outside off, he looked to heave this from way outside off and ends up dragging it towards square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Liam Dawson,Shane Watson,0,False,False,True,caught,"is he giving catching practice or what? Pulled from outside off to midwicket. The short ball didn't really arrive, he didn't time it well either. Peshawar sliding
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Shane Watson,0,False,False,False,,"sparkling drive but straight to mid-off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Shane Watson,0,False,False,False,,"this is a sensational inswinging yorker that was honed in towards Sammy's left toe. He just manages to squeeze it out but in doing so, the ball could've so easily bounced onto the stumps. Sammy has the presence of mind to kick it away too.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Shane Watson,0,False,False,False,,"short and wide outside off, Sammy lets this go assuming it'd be called wide. Umpire reckons it's fine.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Hassan Khan,4,True,False,False,,"drilled to the deep extra cover fence. Too full, he had room as he got to the pitch and gave this a whack
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Hassan Khan,0,False,False,False,,"shapes to cut but is beaten by sharp turn. Wasn't all that short either
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Hassan Khan,0,False,False,False,,"shapes to play a reverse sweep but the ball drifts in, straightens and hits him on the thigh. Height not in question really. The only thing that would've saved him was a thin inside edge. There's a very, very small spike but the only thing it can come in contact is the bat. So he will get away with it. <B> Decision overturned </B>
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Hassan Khan,0,False,False,False,,"backs away and slaps this short ball to cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Hassan Khan,1,False,False,False,,"bunts this past the bowler towards long-on
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Hassan Khan,1,False,False,False,,"eased into the cover region as Sammy gets off the mark. He's still hobbling.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Shane Watson,4,True,False,False,,"belts this waist-high full toss over mid-off. Swatted that away disdainfully
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Shane Watson,1,False,False,False,,"toe-ends an attempted slog down to long-on
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,6,True,True,False,,"straight, full and into his swinging arc. This has been deposited into the second tier, way over long-on. Didn't try to hit it hard, the timing - simply incredible
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,1,False,False,False,,"eases this short delivery to deep cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Shane Watson,1,False,False,False,,"miscues a slog, mid-on, long-off and cover run towards the ball but this plonks between all three
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Shane Watson,0,False,False,False,,"slower length ball on off stump, eased wide of cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,6,True,True,False,,"walloped across the line and gets this over deep midwicket. He dragged this from outside off but still managed to get enough wood on it.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,1,False,False,False,,"drills this full delivery down to long-on
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Ben Laughlin,1,False,False,False,,"makes room to go over the top, Laughlin follows him and bowls a toe-crusher, dabbed into the leg side for a single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,0,False,False,False,,"looked to steer this behind point but was beaten by the slowness. Bailed out of the shot
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,4,True,False,False,,"pulled behind square, beats the man at deep backward square leg. Too short, too slow and this was sitting up nicely
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,1,False,False,False,,"smashed back past the bowler, who is lucky to have not got a finger on it even as he put his right hand out instinctively. <em>I reckon he would've chipped a nail had he got something on that</em>
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Rahat Ali,4,True,False,False,,"slapped past mid-off. So what if he's limping? He can still muscle them. Made room and used the angle to whack this into the gap
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Rahat Ali,0,False,False,False,,"swing and a miss. Looked to pull but was through the stroke way too early
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Rahat Ali,1,False,False,False,,"right into the blockhole, leaves Sammy having no option but to simply block and run. This was right towards his toe
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,4,True,False,False,,"scooped over short fine leg. Too predictable the length this time. Walked across and simply ramped this away
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,0,False,False,False,,"looks to squeeze this behind point but is beaten
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Rahat Ali,1,False,False,False,,"drills this down to wide long-on
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Ben Laughlin,1,False,False,False,,"tries to reverse paddle a low full toss, this tailed in to hit him on the pad but off the pad. There was an appeal for lbw but it wasn't given. Quetta reviewed but the <strong>decision can't be reversed.</strong>
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,4,True,False,False,,"super yorker, tailing in to leave him no option but to jam his bat down. Sammy gets a thick inside edge to the fine leg boundary
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,1,False,False,False,,"whips this to short fine where Watson pulls off a fine stop
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Riki Wessels,Ben Laughlin,1,False,False,False,,"down on one knee as he squeezes the drive straight to mid-off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,6,True,True,False,,"backs away, uses the width and carves a flat six over deep cover. Used the depth of the crease superbly. The high backlift did the trick as it helped bring the momentum down into the stroke. Sensational stuff
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Peshawar Zalmi,Quetta Gladiators,Daren Sammy,Ben Laughlin,1,False,False,False,,"drills this down to long-on, can't get the elevation
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Liam Dawson,0,False,False,False,,"good length outside off, spinning away from him. Cut to point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Liam Dawson,4,True,False,False,,"off to the deep point boundary! Cut away
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Liam Dawson,0,False,False,False,,"good length on off stump, backs away and carves it to point. They race across for the run
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Liam Dawson,0,False,False,False,,"good length on off stump once again, tapped to cover point this time
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Liam Dawson,0,False,False,False,,"full on middle stump, driven straight back to the bowler
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Liam Dawson,1,False,False,False,,"full on off stump, big stride forward and driven to mid off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Umaid Asif,1,False,False,False,,"back of a length outside off, angling into the batsman's body. Pulled along the ground to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Umaid Asif,4,True,False,False,,"back of a length outside off, goes deep onto the back foot and punched past cover. No stopping that!
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Umaid Asif,4,True,False,False,,"<b>carbon copy!</b> Same ball, good length outside off, and comfortably punched off the back foot past point. Shifts all his body weight onto the back foot and carves it thereafter
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Umaid Asif,1,False,False,False,,"good length on off stump, goes onto the back foot, and tapped to midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Umaid Asif,2,False,False,False,,"good length on middle stump, shuffles across to the off side and flicks to deep backward square
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Umaid Asif,0,False,False,False,,"back of a length outside off stump. Extra zip off the surface this time, and soars over the batsman's attempted pull. Through to the keeper
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Hasan Ali,0,False,False,False,,"full on off stump, swinging away from the batsman. Mistimes his front-foot drive to mid off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Hasan Ali,0,False,False,False,,"good length wide outside off, tries to cut but the ball goes over his bat. Nice carry through to the keeper. Misses out on this ball that had some extra width
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Hasan Ali,0,False,False,False,,"good length on off stump, backs away and flat bats it towards the non-striker. Off the bat's top half
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Hasan Ali,0,False,False,False,,"good length on off stump, angles into Watson with the batsman backing away. Carved away to cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Hasan Ali,0,False,False,False,,"full on off stump, tries to line the leg-side flick, but misses the shot completely. Off his bat and onto his pads
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Hasan Ali,1,False,False,False,,"good length on off stump, punched off the back foot to cover point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Liam Dawson,1,False,False,False,,"good length on middle stump, Watson shuffles across to the leg side, and taps to midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Liam Dawson,1,False,False,False,,"full on middle stump, goes onto the back foot and drags a leg-side heave towards deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Liam Dawson,0,False,False,False,,"good length on middle and off, bunted back to the bowler off the back foot
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Liam Dawson,4,True,False,False,,"good length wide outside off, goes onto the back foot and cuts hard. Powerfully played, and uses his wrists well to play it between cover point and point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Liam Dawson,0,False,False,False,,"good length, but wide outside off. Turns into him. Cut to cover point. No run this time
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Liam Dawson,6,True,True,False,,"full on off stump, down on one knee and smacked over cow corner! What a hit. Soars over the man positioned there
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Asad Shafiq,Hasan Ali,0,False,False,True,caught,"<b>the extra pace earns him the wicket!</b> Quick and short outside off, tails into Shafiq, and his leading edge goes straight to cover. Soft dismissal
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Hasan Ali,0,False,False,False,,"good length on off stump, goes onto the back foot and defends back to Hasan
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Hasan Ali,2,False,False,False,,"full on off stump, walks down the wicket and drives down the ground. Hit well, and chase for mid off. Retrieves it though
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Hasan Ali,1,False,False,False,,"good length outside off, mistimes his drive to cover, but that lack of speed allows them to scamper across for the quick run
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Hasan Ali,1,False,False,False,,"full on off stump, it's the slower ball, and his leg-side heave is played too early. Manages to hit it, nonetheless, and drags his shot to deep backward square
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Hasan Ali,2,False,False,False,,"good length on off stump, shuffles across to the off side and nudges it to Wessels at deep backward square
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Wahab Riaz,0,False,False,False,,"full on off stump, defended off the front foot. Pinged to cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Wahab Riaz,0,False,False,False,,"full on off stump, angles across him. Tries to drive inside out but can't connect. Through to the keeper
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Wahab Riaz,0,False,False,False,,"yorker on middle stump, dug back to Wahab Riaz. Well managed
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Wahab Riaz,4,True,False,False,,"<b>falls just beyond short fine leg!</b> Short on middle stump, and pulled over the infield. Top edged, really, but enough behind that to trickle down to the boundary
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Wahab Riaz,1,False,False,False,,"full on off stump, tries to drive away from his body, and inside edged towards the leg side. Played that shot down the wrong line
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Wahab Riaz,0,False,False,False,,"full on off stump, driven to mid on. No run. Minimal footwork from the batsman
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Mohammad Asghar,1,False,False,False,,"back of a length on off stump, goes deep onto the back foot and carved to cover point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Mohammad Asghar,1,False,False,False,,"full on off stump, tries to tee off down the ground, but mis-hits it. Off the bottom of his bat, and through to the man at long on
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Mohammad Asghar,4,True,False,False,,"<b>thumped over cover!</b> Full and wide outside off, manages to get under this delivery and smacked over the infield. No one bothered moving there
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Mohammad Asghar,4,True,False,False,,"back of a length outside off stump, rocks back and pulls over midwicket. Falls between wide long on and deep midwicket. Excellent placement
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Mohammad Asghar,1,False,False,False,,"full outside of, and spins inwards. Tries a slog-sweep towards the leg side, but mistimed to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Mohammad Asghar,1,False,False,False,,"short on middle stump, muscled off the back foot to deep midwicket. He'll keep strike
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Umaid Asif,1,False,False,False,,"good length on off stump, tries to muscle this over to the leg side, but mistimed. Once again to the man in the deep
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Shane Watson,Umaid Asif,0,False,False,True,caught,"<b>there's the big wicket!</b> Short on middle, and Watson walks across to the off side to try and paddle this fine. Can't hit it well enough, and it's a feather touch that goes to the keeper's left. Soft dismissal
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Umaid Asif,1,False,False,False,,"tests him with the short ball first up. Lands on middle stump and soars over his head. Tried to pull, but nowhere near that shot
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Umaid Asif,0,False,False,False,,"good length on off stump, walks across to the off side and covers his stumps. Defended off the back foot
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Umaid Asif,0,False,False,False,,"low full toss on off stump, tapped back by Rameez. Off the bat's toe end
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Umaid Asif,0,False,False,False,,"back of a length outside off, tailing into him. Punched off the back foot to cover point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Umaid Asif,0,False,False,False,,"good length on off stump, defended off the back foot to cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Liam Dawson,1,False,False,False,,"full on off stump, slaps this past the vacant cover area to the man in the deep. Only a single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Liam Dawson,1,False,False,False,,"good length on middle stump, flicked off his pads to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Liam Dawson,6,True,True,False,,"<b>just over long on!</b> That was full on off stump, and he walks down the wicket and smacks it over the bowler's head. Excellent sound off the bat
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Liam Dawson,6,True,True,False,,"<b>another one!</b> DJ Khaled would be proud of that. Full on off stump, and this time the six is muscled over long off! Simply the full followthrough of the bat
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Liam Dawson,0,False,False,False,,"good length outside off, backs away and cut to point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Kevin Pietersen,Liam Dawson,0,False,False,True,caught,"<b>KP's walking!</b> The bowler has the last laugh. Good length outside off, and this one zips straight through. Pietersen tries to cut, but he's edged it
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Mohammad Asghar,1,False,False,False,,"full on off stump, smacked down the ground to long off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Mohammad Asghar,0,False,False,False,,"good length on off stump, spins into the left-hander. Tapped to midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Mohammad Asghar,4,True,False,False,,"full outside off, spinning inwards and it's <b>reverse swept!</b> Beats short third man, and no stopping that!
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Mohammad Asghar,0,False,False,False,,"good length on off stump, cramps him for room. Punched towards the non-striker
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Mohammad Asghar,1,False,False,False,,"short and wide outside off, walks down the ground and smacks it to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Mohammad Asghar,6,True,True,False,,"ends the tenth with a maximum!</b> Full outside off, and he meets the ball on the full. And lifts it - inside out - over cover. Terrific shot to end the over
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Wahab Riaz,1,False,False,False,,"there's an appeal for lbw but this one rolls off the back thigh to third man. Looked to play the short arm jab but was beaten for pace
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Wahab Riaz,1,False,False,False,,"length on off, slices this down to third man
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Wahab Riaz,1,False,False,False,,"chance at the non-striker's end, but Wahab misses. Once again beaten for pace as he looks to work this to the leg side. Legbye taken
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rameez Raja,Wahab Riaz,0,False,False,True,caught,"the change of pace has done the trick and Quetta are sliding. Rameez hops back and looks to work this length ball off his hip but it doesn't arrive, he closes the bat face too early and ends up getting a leading edge to Sammy who takes a dolly at midwicket.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,4,True,False,False,,"delicately done. So typical of Sarfraz. Smart batting. Hint of width to this delivery angling away, he uses the pace to simply dab this past the keeper and beats short third man.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,1,False,False,False,,"crisp drive to deep cover point
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Liam Dawson,1,False,False,False,,"drifting into middle and leg, tucked to midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Liam Dawson,1,False,False,False,,"down on one knee as he sweeps this fiercely on the bounce to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Liam Dawson,0,False,False,False,,"tossed up on middle, he lunges forward and defends this into the off side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Liam Dawson,0,False,False,False,,"shapes to sweep and gets into an ugly tangle as the ball strikes him full but the impact was outside off, or so it seems. <strong>Liam Dawson has asked for a review. </strong> First thoughts: Missing off. There's a hint of glove as well. Can't be given even if it would've gone on to hit. <b> Decision upheld </b>
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Liam Dawson,4,True,False,False,,"stunning stroke. Backs away, gets under the length and lofts this inside-out over extra cover. Superb
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Liam Dawson,1,False,False,False,,"steps out and lofts this down towards long-on
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Mohammad Asghar,0,False,False,False,,"sharp turn and bounce. Sarfraz looks to run this down but this wasn't all that short. Beaten
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Mohammad Asghar,4,True,False,False,,"swept from outside off, picks the gap between deep square and deep midwicket. Outstanding batsmanship
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Mohammad Asghar,1,False,False,False,,"gentle push into the off side as they scamper a single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Mohammad Asghar,1,False,False,False,,"too short, he rocks back and pulls to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Mohammad Asghar,1,False,False,False,,"nice drift, but he waits for the turn and then dabs this into the off side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Mohammad Asghar,1,False,False,False,,"steps out and drills this tossed up delivery down to long-on. Got too close to the pitch of the delivery and couldn't get the elevation as a result.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Umaid Asif,0,False,False,False,,"yorker-length delivery that tails late to hit him on the pad.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Umaid Asif,1,False,False,False,,"backs away to slap this but the slower length ball holds onto the surface, dabbed into the off side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Umaid Asif,1,False,False,False,,"angling into middle and leg, worked off his hip to deep square
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Umaid Asif,1,False,False,False,,"floats this full outside leg stump as he sees the batsman backing away, squeezed to sweeper cover
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Umaid Asif,1,False,False,False,,"mistimes this hook shot down to fine leg, the ball got big on him
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Umaid Asif,1,False,False,False,,"slower length ball on leg stump, he backs away to slash. This gets stuck onto the pitch and lobs off the top part of the bat to the off side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Hasan Ali,1,False,False,False,,"yorker that tails away late, squeezed into the off side for a quick single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Hasan Ali,4,True,False,False,,"this is a crunching drive, the cover fielder thought this wasn't too far from him and hared back, only to see the ball gather pace. Superb
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Hasan Ali,1,False,False,False,,"turns this gently into the square leg region for an easy single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Hasan Ali,1,False,False,False,,"backs away and dabs this behind point for a quick single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Hasan Ali,1,False,False,False,,"pulled to deep square, fetched it from outside off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Hasan Ali,0,False,False,False,,"beaten by the slowness of the surface as he backs away to cut, ends up defending back to the bowler
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,1,False,False,False,,"<strong>nearly chopped on!</strong> Too close for him to play the delicate dab to third man, gets a thick inside edge that rolls off the pad to the off side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Wahab Riaz,2,False,False,False,,"mistimes a hoick down towards deep midwicket, excellent running to scamper back for the second
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Wahab Riaz,4,True,False,False,,"bottom-edges a cut that races to the third man boundary. Fortune favours the brave, this wasn't far from the keeper.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Wahab Riaz,0,False,False,False,,"right into the blockhole, squeezed out
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Wahab Riaz,1,False,False,False,,"reverse swing, another superb yorker that's been turned to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,2,False,False,False,,"works this off his hip to deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Hasan Ali,1,False,False,False,,"spears in a superb yorker from around the stumps, squeezed towards point. A direct hit at the bowler's end and Rossouw would've been gone
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Hasan Ali,1,False,False,False,,"driven back past the bowler to mid-off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Hasan Ali,2,False,False,False,,"
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Hasan Ali,4,True,False,False,,"the umpire was in danger of being smashed on the head by that flat-batted slap. Too short, he backed away and literally gave this a thump. Shah had to duck for cover quickly, this one whizzed past his ears.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Hasan Ali,1,False,False,False,,"pulled into the deep midwicket region for an easy single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Hasan Ali,1,False,False,False,,"looks to belt this over mid-on but gets a thick inside edge towards midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,0,False,False,False,,"full and tailing away from middle, turned to the leg side
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,4,True,False,False,,"looked for a yorker, but turned out to be a full toss that beat the batsman's swing. Too quick even for Kamran because the ball hit a spot and just took off. That's really tough on the keeper.
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,0,False,False,False,,"length outside off, beaten as he looks to cut this
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,4,True,False,False,,"threads the gap between cover and mid-off. Wahab didn't do much wrong. Slower length ball angling away, he backed away to open up the off side and nail this
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Wahab Riaz,1,False,False,False,,"thick outside edge to this yorker, down to third man
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Wahab Riaz,0,False,False,False,,"given out lbw as he misses a full toss that tails in to hit his left pad. First impression was it may have been missing. Proved right on replay. All three stumps were visible at the point of impact. <b> Decision overturned as Rossouw reviews </b>
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Umaid Asif,1,False,False,False,,"yorker on middle and leg, gets a thick inside edge to fine leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Umaid Asif,1,False,False,False,,"steps out and punches this to mid-off for a quick single
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Umaid Asif,2,False,False,False,,"backs away and pulls this into the gap at deep midwicket
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Umaid Asif,1,False,False,False,,"full on middle, he makes room and squeezes the drive to the edge of the ring at mid-off
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Rilee Rossouw,Umaid Asif,1,False,False,False,,"short on middle, pulled to deep square leg
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Umaid Asif,1,False,False,False,,"backs away and drills this down to long-on
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Dwayne Smith,4,True,False,False,,"full outside off, he makes room and thumps this to the deep extra cover boundary to level the scores. Unbelievable timing
+",parquet
+parquet_pseudo_match_PZ_vs_QG,PSL (inferred from team names),unknown (no explicit match_id in source),,Quetta Gladiators,Peshawar Zalmi,Sarfaraz Ahmed,Dwayne Smith,1,False,False,False,,"pulled on the bounce to deep midwicket. <B> Hugs in the dugout as Sir Viv runs up to Moin Khan. Game set and match. </b> What a partnership this between Rossouw and Sarfraz. What this result also means is the curtains come down on Lahore's campaign. They can't progress into the final four anymore.
+",parquet

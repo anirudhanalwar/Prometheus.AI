@@ -1,0 +1,357 @@
+=== Match 1: Chepauk Kings vs Wankhede Titans (2 overs/innings) ===
+-- Innings 1: Chepauk Kings batting, Wankhede Titans bowling (true dismissal: bowled) --
+  1.1  Rohan Patil to Arun Shankar  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "That's a poor shot, but it still gets the boundary! Short of length delivery and Shankar goes ahead with the cut, not knowing that the ball will hold in the pitch. Gets some glove on it though and this races away towards short fine for a four"
+  1.2  Rohan Patil to Arun Shankar  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off, he waits and then slaps it to the off side. He wanted two but can only get one"
+  1.3  Rohan Patil to Arun Shankar  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Arun goes big, and he gets a six. Fullish ball around off stump, and that's the shot of the day from Arun. Swings his bat in anticipation of getting to the pitch and then sends it soaring over the leg side"
+  1.4  Rohan Patil to Arun Shankar  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "On a length around off, Shankar punches it to out near the boundary for one"
+  1.5  Rohan Patil to Vivek Raman  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Shorter and outside off, Raman tries to cut it but only swishes at thin air. That was the first run the King's have scored in this World Cup"
+  1.6  Rohan Patil to Vivek Raman  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Huge appeal for lbw as Patil hits a hard length and gets the ball to cut in. Raman can only get bat on it. Ball goes past the leg stump and that could have easily missed leg stump, though there was some glove involved too. They take two"
+  2.1  Sameer Kulkarni to Arun Shankar  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Kulwant misses a fuller ball delivery by an inch and that has cost him a run. It was in the slot, he went through with the works it away but could only get two runs as it ran past short third"
+  2.2  Sameer Kulkarni to Vivek Raman  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Goes back and punches the shortish ball to out near the boundary for a couple. It was a slower one from Kulkarni, as it was around 106kmph"
+  2.3  Sameer Kulkarni to Vivek Raman  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Pace off on a well-pitched ball, bounces and lands wide of the crease. Raman tried to push it towards point but missed the line completely. Was looking for an edge but couldn't get anything"
+  2.4  Sameer Kulkarni to Vivek Raman  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off, Raman sends it away with a lot of power and the man at out near the boundary can't do much. 124ks"
+  2.5  Sameer Kulkarni to Vivek Raman  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "Raman was bowled by a short, turning delivery from Sameer Kulkarni."
+    draft (pre-correction): "Raman's been done in by the a turning delivery. He was looking to go over the off side, but got it off the bottom of the bat and into his stumps. Was a shortish ball that turned away from middle stump"
+  2.6  Sameer Kulkarni to Karthik Iyer  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "that's a top hit from Karthik. He picked the length early, got under the ball and drilled it down the ground for a huge six. Got just enough bat on that to clear the ropes in front of point"
+-- Innings 2: Wankhede Titans batting, Chepauk Kings bowling (true dismissal: caught) --
+  1.1  Arun Shankar to Rohan Patil  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "not where he intended, but the ball still goes for four. Arun shortens his length and tries to get it past the leg stump, but this time gets it too straight, allowing Patil to put away and hit it towards the backward point boundary"
+  1.2  Arun Shankar to Rohan Patil  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Arundhati goes up and it's a legcutter, the line was down leg. Dabbed in to the off side"
+  1.3  Arun Shankar to Rohan Patil  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Rohit, you can do better than that! This was a low a high full delivery outside off and this was slapped. The ball cleared the fence at down the ground, but it goes over out near the boundary too. Can be hit for 96 runs from 20 balls. Patil is absolutely ripping things up"
+  1.4  Arun Shankar to Rohan Patil  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a testing length, nips back in and takes the glove as it bobbles past close behind the batter. The keeper was way out of position too, but that allowed the single"
+  1.5  Arun Shankar to Sameer Kulkarni  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball around off, defended back. A turning delivery, and that's been called a wide"
+  1.6  Arun Shankar to Sameer Kulkarni  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball around off. Dabbed towards the leg side for a couple of runs."
+  2.1  Vivek Raman to Rohan Patil  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "fuller and wider, sent away towards the off side for a single. The fielders misfield so it comes back in. Wasn't that far from out near the boundary. Wankhede Titans keep chipping away with the runs."
+  2.2  Vivek Raman to Sameer Kulkarni  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "short ball that takes the pace off. Kulkarni swipes it towards down the ground for two more"
+  2.3  Vivek Raman to Sameer Kulkarni  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Raman goes full and wide of off, as he tries to movement the ball back in. Kulkarni sends it away inside-out but ends up hitting it straight to the off side"
+  2.4  Vivek Raman to Sameer Kulkarni  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "fullish, angling into the pads and that's a gift for Kulkarni. He works away it nicely to out near the boundary backward square and gets off strike too"
+  2.5  Vivek Raman to Sameer Kulkarni  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "Kulkarni is caught by the fielder at mid-off!"
+    draft (pre-correction): "Kulkarni holes out to the off side! This was a short ball, and Kulkarni went for the puts away. But he didn't get it right, as it came off his back leg. The ball popped up in front of the fielder, who took a couple of steps forward and then ran towards the bowler's end"
+  2.6  Vivek Raman to Tushar Jadhav  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Tushar has made it look so easy! He's not a great hitter, but in this format he manages to get the timing right and pick up maximums. This was shortish outside off, and Tushar jumped across his stumps and smashed that over out near the boundary"
+
+=== Match 2: Eden Falcons vs Ferozeshah Warriors (2 overs/innings) ===
+-- Innings 1: Eden Falcons batting, Ferozeshah Warriors bowling (true dismissal: lbw) --
+  1.1  Harpreet Dhillon to Soham Ganguly  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Ganguly goes after the short ball. And he gets it past the off side, who wasn't in place to stop that. Was a slower delivery too"
+  1.2  Harpreet Dhillon to Soham Ganguly  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Dhillon hits his mark this time. Hits the a turning offbreak, beats the edge as Soham tries to defend with an open face and it runs back to the bowler"
+  1.3  Harpreet Dhillon to Soham Ganguly  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "the first six of the day, that's a big hit from such a small man. Not an awful ball to be fair, but he just picked his spot and hammered it over out near the boundary for another maximum"
+  1.4  Harpreet Dhillon to Soham Ganguly  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Dhillon gets lucky! On a length and angling in towards the stumps, the keeper was at the other end. Soham's leg-eys were not in with he tried to works it away this over head. The ball popped up off his thigh pad and was taken by the keeper"
+  1.5  Harpreet Dhillon to Riju Bose  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Dhillon strikes first ball! He's been a bit greedy so far, but this was the longer side. It was a knuckle ball and he went for a big sends it away to beat the fielder at the off side"
+  1.6  Harpreet Dhillon to Riju Bose  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Dhillon goes short and wide of off stump, the ball nips back in and beats the bat's outside edge. Called a wide"
+  2.1  Gurdeep Sandhu to Soham Ganguly  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Gurdeep Sandhu to Soham Ganguly, 3 runs, 142kph. In the air but safe! a testing length and just outside off. Spinning away, Ganguly opens up his stance and cuts it square of out near the boundary. The fielder sprints in and tries to cut it off but can't get there"
+  2.2  Gurdeep Sandhu to Riju Bose  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Gurdeep Sandhu to Riju Bose, run out!! Oh dear! The only thing that could save this was the fielding error from Shadab. Was a shortish ball and he went back for the puts away high. Didn't get it off the middle of the bat though and the top-edge goes towards the leg side, behind the wicket. Couldn't quite reach in time and was sent down by Fakhar Zaman. Riju Bose was on strike when the fielder ran across to take out the bails. And then he took the stumps after taking off his helmet. So this is a very costly run-out. Riju Bose ran out (Shadab)"
+  2.3  Gurdeep Sandhu to Riju Bose  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Gurdeep Sandhu to Riju Bose, no run, more of the same from Gurdeep. Was a short ball that came in with pace and beat the batter on the up. But the umpire wanted to see if it was going down leg"
+  2.4  Gurdeep Sandhu to Riju Bose  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "in the airrrr and outtttt! Shortish ball that's been hammered through the line. Beats the fielder at point with a swivel of the wrists"
+  2.5  Gurdeep Sandhu to Riju Bose  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "Bose was ruled out lbw as Sandhu's delivery kept coming back in and hit him on the front leg."
+    draft (pre-correction): "Sandu gets his first wicket! This was a good length and angled in, spun away from the right-hander. He tried to works it away but missed it completely. The ball hit him on the front leg, and that's enough for Sandhu to celebrate. The umpire is not happy with this decision though. It looked like he was going down leg, but the ball kept coming back in. And then, the batsman had to walk across his stumps too. So it's given as lbw"
+  2.6  Gurdeep Sandhu to Abir Chatterjee  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a change of pace, drags it down leg and gets some bat movement. Gets a six over the keeper for an easy six"
+-- Innings 2: Ferozeshah Warriors batting, Eden Falcons bowling (true dismissal: stumped) --
+  1.1  Soham Ganguly to Harpreet Dhillon  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "brings out the reverse works it away and sends this between the off side and short third. Dhir was set for the shot as he jumped across to meet a well-pitched ball, didn't get enough power on that"
+  1.2  Soham Ganguly to Harpreet Dhillon  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off, punched to the left of point. Just four from the over"
+  1.3  Soham Ganguly to Harpreet Dhillon  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "this was a low a high full delivery, but the length was too short for the legbreak and that's all Dhillon needed. He stood tall, made room and went big it over down the ground"
+  1.4  Soham Ganguly to Harpreet Dhillon  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "full and angling into the pads. Gently nudged towards out near the boundary backward the leg side"
+  1.5  Soham Ganguly to Gurdeep Sandhu  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Gurbaz goes for a works it away but misses as he gets hit on the body"
+  1.6  Soham Ganguly to Gurdeep Sandhu  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Gurbaz comes around and shies at a well-pitched ball angling in to finish around middle. Slices it over the leg side but it's wide of out near the boundary who was on his toes and has to dive across to save the boundary"
+  2.1  Riju Bose to Harpreet Dhillon  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Dhillon's been helped by a misfield from the keeper. Wasn't all that away from the body as he went for the works it away, but he ended up hitting it to out near the boundary backward the leg side and got two. The throw was quick, but Fakhar couldn't get under it"
+  2.2  Riju Bose to Gurdeep Sandhu  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "fuller than a good length, angling in and worked away past the leg side for a couple of runs. Just over the fielder at out near the boundary backward square"
+  2.3  Riju Bose to Gurdeep Sandhu  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Bose gets it to dip and turn in, well outside off stump. Sandhu was looking for the works away but can't connect"
+  2.4  Riju Bose to Gurdeep Sandhu  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "oh dear, an edge and it races away for four! Fullish ball outside off. Sandhu opens up the off-side boundary with a big sends it away but can't control his timing as he slices this to the right of short third who was inside the circle"
+  2.5  Riju Bose to Gurdeep Sandhu  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "Sandhu was stumped by the keeper as he failed to get back for the run."
+    draft (pre-correction): "Eden Falcons are taking this game away from the Warriors. This was a short ball, but it was wide of off stump and Sandhu tried to puts away it over the leg side. The ball went past his bat and hit him on the back thigh. He didn't even try to get back for the run. The keeper did all the work and he had no chance"
+  2.6  Riju Bose to Manpreet Sidhu  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "that's a six to cap off the over. A short ball and it was well away from him, but he stood out near the boundary in the crease and swung through to clear cow corner"
+
+=== Match 3: Chinnaswamy Strikers vs Rajiv Royals (2 overs/innings) ===
+-- Innings 1: Chinnaswamy Strikers batting, Rajiv Royals bowling (true dismissal: run out) --
+  1.1  Ravi Teja to Manjunath Gowda  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shot! Not a bad ball to dismiss any batter. On the shorter side, straightens off the deck and keeps coming in with the angle but Gowda uses the pace he has to work it away it over short fine"
+  1.2  Ravi Teja to Manjunath Gowda  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "dug in short outside off, Gowda sways out of the way and it goes past the keeper"
+  1.3  Ravi Teja to Manjunath Gowda  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Mistimed but it will carry. Too full from the bowler, Gowda goes after that with a high-elbowed works away and slices it over the leg side"
+  1.4  Ravi Teja to Manjunath Gowda  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a testing length and outside off, put away towards out near the boundary for one"
+  1.5  Ravi Teja to Prakash Rao  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a testing length, nips back in from outside off and hits the top of middle. Nudged to short the leg side"
+  1.6  Ravi Teja to Prakash Rao  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "oh, wow! This was a very poor shot. Picked the short ball and went big it across the line. The ball kept going over the infield as the keeper fumbled with his feet at the off side. A direct hit would have been in for the bowler"
+  2.1  Siddharth Reddy to Manjunath Gowda  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shorter and skidding back in, Gowda shuffles across and helps it to the left of out near the boundary for three more"
+  2.2  Siddharth Reddy to Prakash Rao  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "shorter in length, and outside off. Opens the bat's face to steer it past point for a couple of runs"
+  2.3  Siddharth Reddy to Prakash Rao  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "tossed up nicely and spinning away from outside off. Dabs it towards the off side"
+  2.4  Siddharth Reddy to Prakash Rao  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Raced down and launched with a bit of an inside out bat movement. And that's the over for which Chinnaswamy Strikers have got their first boundary"
+  2.5  Siddharth Reddy to Prakash Rao  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:deterministic_fallback]
+    "Prakash Rao is run out!"
+    draft (pre-correction): "Reddy gets a wicket off his first ball. The length was short and the line wide of off, Prakash went for the cut but got it off the bottom of the bat to the keeper's left. Chinnaswamy Strikers lose 10 runs"
+  2.6  Siddharth Reddy to Sharath Kumble  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "that was a shot from the heart! The length outside off was inviting and it's that kind of length, you have to be able to get under it and this man has got underneath that delivery. Whacked over the leg side for six"
+-- Innings 2: Rajiv Royals batting, Chinnaswamy Strikers bowling (true dismissal: hit wicket) --
+  1.1  Manjunath Gowda to Ravi Teja  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Ravindra, you can't do this! He's not even close to the ball at all. Short and wide outside off, Teja cuts it through point for four more. This could be a key over"
+  1.2  Manjunath Gowda to Ravi Teja  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "tossed up and outside off, pushed back to the bowler"
+  1.3  Manjunath Gowda to Ravi Teja  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "short ball but it's been put away over the leg side. Teja gets down and goes big worked away over a leaping short fine fielder for his first six of the night"
+  1.4  Manjunath Gowda to Ravi Teja  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "fuller ball and this time, the length is shorter. Teja plays a back-foot punch to out near the boundary"
+  1.5  Manjunath Gowda to Siddharth Reddy  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "gets it to turn away from the left-hander, and he defends this to short third. Just not quite enough bounce"
+  1.6  Manjunath Gowda to Siddharth Reddy  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a testing length and into the pads, tucked away through backward of point. And there's enough time to dash back for two"
+  2.1  Prakash Rao to Ravi Teja  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "oh dear! The off side, behind the wicket has come charging in and this time it's not a direct hit. Wasn't out of control but he got his feet way outside the line of the stumps as he ran back to intercept the shot. Was an attempted works away which ended up coming off the inside edge"
+  2.2  Prakash Rao to Siddharth Reddy  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a change of pace that comes out as a short ball and goes further down. The fielder at the off side has done well to keep it in and stop the second, though"
+  2.3  Prakash Rao to Siddharth Reddy  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a testing length, angling in towards off stump and defended back to the bowler"
+  2.4  Prakash Rao to Siddharth Reddy  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shorter and this time it comes out as an overpitched ball. This allows Siddharth to get underneath the bat, and then smash a puts away wide of down the ground"
+  2.5  Prakash Rao to Siddharth Reddy  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "hit wicket! Siddharth Reddy is out!"
+    draft (pre-correction): "hit wicket! And that's the end of a fine knock from Siddharth. This was short and wide, as he tried to cut it but missed. The ball went past his outside edge and hit him on the back leg"
+  2.6  Prakash Rao to Venkat Chalapathi  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "in the air and in the gap! Picked up from outside off, Venkat Chalapathi shimmies down the track and goes big it over out near the boundary for six. That's a much-needed six"
+
+=== Match 4: Arun Jaitley Blazers vs Narendra Modi Panthers (2 overs/innings) ===
+-- Innings 1: Arun Jaitley Blazers batting, Narendra Modi Panthers bowling (true dismissal: bowled) --
+  1.1  Keshav Trivedi to Rajeev Malhotra  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "this time he goes for the reverse works it away, picks up a boundary. The slower one from Trivedi and that made this easier for him, played with the spin through backward square. One bounce over the ropes. He's getting off the mark in style"
+  1.2  Keshav Trivedi to Rajeev Malhotra  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "142ks, full and wide outside off. Malhotra tries to hit it through the off side but he gets no timing whatsoever"
+  1.3  Keshav Trivedi to Rajeev Malhotra  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "that's a poor delivery, shortish and wide of off. It was the legbreak as well, which suggests it should've been in the slot for Malhotra to chop it over point. He gets enough on it to clear the fielder and go all the way"
+  1.4  Keshav Trivedi to Rajeev Malhotra  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a fuller ball delivery, dug out with authority to the off side. Another single"
+  1.5  Keshav Trivedi to Aakash Khanna  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a testing length outside off, chopped to the off side"
+  1.6  Keshav Trivedi to Aakash Khanna  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Dances down to the pitch of the ball and works it away, gets it past the diving the leg side fielder for a couple"
+  2.1  Bhavesh Solanki to Rajeev Malhotra  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off, Malhotra gets across and works it away over the leg side. The fielder dives to his left but can't quite get there"
+  2.2  Bhavesh Solanki to Aakash Khanna  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "good length and outside off, bashed to the right of out near the boundary for a couple. The only way you will get to the park this season is by hitting it over the fence"
+  2.3  Bhavesh Solanki to Aakash Khanna  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a change of pace outside off, Khanna stretches out and pats this to point"
+  2.4  Bhavesh Solanki to Aakash Khanna  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "this time, Khanna picks the bones out of it. The knuckle ball and Khanna has just a few steps to take as he smacks this straight down the ground for four"
+  2.5  Bhavesh Solanki to Aakash Khanna  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "Khanna was bowled by Solanki."
+    draft (pre-correction): "and now a wicket for the home side. Solanki gets his second, and this time it's a knuckle ball that does the trick. Khanna was looking to go over the off side but he couldn't get under the length of the ball as well as the pace on it. The ball skidded past the outside edge and hit middle stump"
+  2.6  Bhavesh Solanki to Varun Chopra  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "wow! Wow! And another six, and this time it's a huge one. A full ball from Solanki around off stump. The ball comes on, but the length isn't short enough to get away with a punch shot. So it has to be hit through the line, and Chopra goes big works it away it over the leg side"
+-- Innings 2: Narendra Modi Panthers batting, Arun Jaitley Blazers bowling (true dismissal: caught) --
+  1.1  Rajeev Malhotra to Keshav Trivedi  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a change of pace that's been worked away for four. He was looking to hit the ball across, but he got it off his body and into the gap in front of point"
+  1.2  Rajeev Malhotra to Keshav Trivedi  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "full, wide and sent away to the off side. They don't get a single"
+  1.3  Rajeev Malhotra to Keshav Trivedi  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "that's a magnificent shot and it should go a long way in taking you to your next level of cricketing skills. This was the slower offspinner, at 103kph, but he went through with his full length, which also meant that Trivedi could launch this over out near the boundary"
+  1.4  Rajeev Malhotra to Keshav Trivedi  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball angling away from the body, clipped to out near the boundary for one more. The run rate is hovering around 7"
+  1.5  Rajeev Malhotra to Bhavesh Solanki  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball around middle, worked to the leg side"
+  1.6  Rajeev Malhotra to Bhavesh Solanki  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "nails a rising delivery, but it's short outside off. It was going to be over-pitched and that made things difficult for Malhotra. Solanki manages to get enough bat on it to clear point and run two"
+  2.1  Aakash Khanna to Keshav Trivedi  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Khanna goes a tad wide of the crease, which lets Trivedi free his arms and he sends it away through point for three"
+  2.2  Aakash Khanna to Bhavesh Solanki  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a testing length, worked to the right of out near the boundary. They come back for two as they don't want a tight over"
+  2.3  Aakash Khanna to Bhavesh Solanki  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Khanna gets away with an offbreak, and that's what it was. The ball skidded down from round the wicket, and then went on to beat the batsman for pace as he prodded at it"
+  2.4  Aakash Khanna to Bhavesh Solanki  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "the slower short ball, a change of pace to be precise. And it's been put away for four by Solanki! Not the cleanest of shots but all that counts now. The off side, behind the wicket was in and he made room and went through with the puts away"
+  2.5  Aakash Khanna to Bhavesh Solanki  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "Bhavesh Solanki is caught by the fielder at backward of the leg side!"
+    draft (pre-correction): "Aakash Khanna gets the big fish! This was a short ball outside off, and Solanki went for the puts away. But he didn't get to the pitch of it, and ended up slicing it towards out near the boundary backward the leg side. The fielder there had no trouble in snaring that"
+  2.6  Aakash Khanna to Jignesh Rathod  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Jignesh Rathod finally breaks free! He clears his front leg and pumps it over wide down the ground for six more"
+
+=== Match 5: Chepauk Falcons vs Barabati Blasters (2 overs/innings) ===
+-- Innings 1: Chepauk Falcons batting, Barabati Blasters bowling (true dismissal: lbw) --
+  1.1  Biju Patnaik to Murugan Velu  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shot! Velu is taking this game away from him, but that's what makes it good cricket. A legbreak outside off and Velu uses the width to slap a sends it away through covers. Gets four for his trouble!"
+  1.2  Biju Patnaik to Murugan Velu  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off and jags back in. Misses the cut altogether"
+  1.3  Biju Patnaik to Murugan Velu  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "into the stands! A change of pace from Patnaik and this one sits up nicely. Velu gets under it, making room to thrash it over cow corner for six more"
+  1.4  Biju Patnaik to Murugan Velu  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shortish and wide of off. Velu opens the bat face to guide it down to short third for a run"
+  1.5  Biju Patnaik to Dinesh Karthikeyan  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball angled across, blocked in the end"
+  1.6  Biju Patnaik to Dinesh Karthikeyan  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "dug in short and angling into the body, DK swivels back and puts away it wide of out near the boundary for a couple. 140kph"
+  2.1  Satya Mohapatra to Murugan Velu  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off. Velu comes forward and plays a shot to the off side's right. The fielder misfields, which means that two runs for Velu"
+  2.2  Satya Mohapatra to Dinesh Karthikeyan  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "shortish and wide of off stump. Karthikeyan waits for the ball to come before chipping it down the ground, well in front of square on the off side for a couple more run"
+  2.3  Satya Mohapatra to Dinesh Karthikeyan  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Mohapatra hits a hard length and gets it to hold its line outside off. The ball spins away, beats the attempted cut and goes past the keeper"
+  2.4  Satya Mohapatra to Dinesh Karthikeyan  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shot! Short of a good length outside off and that's all Dinesh needs. Opens the face of the bat at the last moment and nails it past point!"
+  2.5  Satya Mohapatra to Dinesh Karthikeyan  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:deterministic_fallback]
+    "Dinesh Karthikeyan is trapped right in front — given LBW to Satya Mohapatra!"
+    draft (pre-correction): "oh dear! That's a massive lbw call, and it's given. This was the knuckle ball from Mohapatra, and it pitched on middle stump. The ball then spun back in sharply to beat DK who was looking to work this off his pads towards the leg side. He missed the works away completely and got rapped on the front pad"
+  2.6  Satya Mohapatra to Senthil Raja  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "bang! Right into the slot and that's been mowed. Into the stands. Oh, my goodness. This has been a great innings so far from Raja. That is incredible. A big movement of the head to get it up, over the leg side and into the stands"
+-- Innings 2: Barabati Blasters batting, Chepauk Falcons bowling (true dismissal: stumped) --
+  1.1  Murugan Velu to Biju Patnaik  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shot! The ball just sat up for him to be able to do that. A well-judged sends it away, through the off side and beats the fielder in the ring too."
+  1.2  Murugan Velu to Biju Patnaik  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball in the channel outside off, punched to point. A change of pace has been quite effective so far"
+  1.3  Murugan Velu to Biju Patnaik  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "this will be a game-winning six! What an innings from Patnaik. This was a slower one, but just outside off stump and the length isn't great as well. Patnaik gets under it and lofts it over out near the boundary for six. All of 90m"
+  1.4  Murugan Velu to Biju Patnaik  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shorter and outside off, he cuts to out near the boundary for a run"
+  1.5  Murugan Velu to Satya Mohapatra  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "dangled up full and outside off. Mohapatra goes for the scoop, but can't find the middle of the bat as he miscues it towards short third"
+  1.6  Murugan Velu to Satya Mohapatra  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "just short of a good length, but the line is wide outside off. Mohapatra stands tall and punches it past point for a couple"
+  2.1  Dinesh Karthikeyan to Biju Patnaik  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball just outside off. Nudged with the turn to out near the boundary. And, they come back for two. The third is called on the bounce!"
+  2.2  Dinesh Karthikeyan to Satya Mohapatra  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a high full delivery outside off and that has been whipped to out near the boundary. They get two more. And it's a 90-run over!"
+  2.3  Dinesh Karthikeyan to Satya Mohapatra  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball that jags away just a tad. Hits the back of the bat and rolls off to point"
+  2.4  Dinesh Karthikeyan to Satya Mohapatra  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a change of pace on a length outside off and Mohapatra opens up his stance to scoop it over the leg side. The fielder inside the circle was too square, so he could have easily put in the dive but just couldn't get there. In fact, he was even well short and that's how good is Mohapatra"
+  2.5  Dinesh Karthikeyan to Satya Mohapatra  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "stumped by a mile! This was the knuckle ball, and it's been put away to the off side. The fielder there runs in and then fires a throw at the bowler's end. Mohapatra has no clue about this, and he's gone for his first run of the day."
+    draft (pre-correction): "stumped by a mile! This was the knuckle ball, and it's been put away to the off side. The fielder there runs in and then fires a throw at the bowler's end. Mohapatra has no clue about this, and he's gone for his first run of the day"
+  2.6  Dinesh Karthikeyan to Debashish Nayak  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shot! a well-pitched ball angling across. Nayak uses the depth of the crease to get under it and thrashes this over wide down the ground for a sixer"
+
+=== Match 6: Holkar Hurricanes vs Green Park Giants (3 overs/innings) ===
+-- Innings 1: Holkar Hurricanes batting, Green Park Giants bowling (true dismissal: run out) --
+  1.1  Imran Siddiqui to Rajat Verma  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Verma's first boundary after taking the field! a well-pitched ball outside off, he stays back and punches it past the off side with an open bat face. That should ease some nerves for Verma"
+  1.2  Imran Siddiqui to Rajat Verma  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a testing length, angling into middle stump, defended"
+  1.3  Imran Siddiqui to Rajat Verma  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Verma continues his rampage! This time it's a high full delivery outside off, he gets under the ball and smokes it over the down the ground fence. 21 runs off that one over!"
+  1.4  Imran Siddiqui to Rajat Verma  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off, pushed to the left of down the ground for a single"
+  1.5  Imran Siddiqui to Nitin Saxena  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off, sent away to the right of point. Srishti Singh fielding"
+  1.6  Imran Siddiqui to Nitin Saxena  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Saxena tries to reverse-swivel the ball but can't get it off the middle of his bat. It's a wide called"
+  2.1  Zaid Ansari to Rajat Verma  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Verma hits the gap and runs three! a change of pace, Verma was looking to cut this, but it came out as a short arm jab through point. Hales ran around from the off side and kept the ball in play, allowing Verma to get back for the third run"
+  2.2  Zaid Ansari to Nitin Saxena  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off, opens the face and guides it past point for a couple of runs"
+  2.3  Zaid Ansari to Nitin Saxena  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball, pitching outside leg and angling across to go past the works away"
+  2.4  Zaid Ansari to Nitin Saxena  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a change of pace which sits up nicely for the skidder. Saxena leans into it and sends it whistling past the leg side"
+  2.5  Zaid Ansari to Nitin Saxena  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball around off, defended back to the bowler"
+  2.6  Zaid Ansari to Nitin Saxena  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Saxena has been a handful for this side so far. A full ball on leg, he gets under it and goes big-works it away it high over the leg side. The fielder was inside the circle though"
+  3.1  Faisal Qureshi to Rajat Verma  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "Verma gets to his fifty in style! Short of length around off. Verma waits for the ball and cuts it wide of out near the boundary backward the leg side"
+  3.2  Faisal Qureshi to Nitin Saxena  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "fullish outside off, worked to point"
+  3.3  Faisal Qureshi to Nitin Saxena  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shortish on middle and leg, put away down to out near the boundary backward square for a couple more"
+  3.4  Faisal Qureshi to Nitin Saxena  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball around off and this time, Saxena does not read it as early. He goes for the works away across the line and only manages to get it past short leg for three"
+  3.5  Faisal Qureshi to Rajat Verma  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "Verma is run out by a direct hit at the non-striker's end!"
+    draft (pre-correction): "Verma's been run out by a direct hit at the non-striker's end! A shortish ball, angling in towards middle and leg. Verma tries to puts away it but gets an inside edge that runs past his pad and into the keeper's gloves. The batsmen don't even bother to check if they have nicked it as Green Park go for the run-out. Verma is gone!"
+  3.6  Faisal Qureshi to Abhay Tomar  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "tosses it up and gets it to keep a little low, pushed towards the off side. He was looking to work it through point but couldn't beat the infielders"
+-- Innings 2: Green Park Giants batting, Holkar Hurricanes bowling (true dismissal: hit wicket) --
+  1.1  Rajat Verma to Imran Siddiqui  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "that's a lovely shot! Verma drops it short and goes back across the left-hander, who reads him early. Cuts hard past the leg side to beat out near the boundary to his right for four"
+  1.2  Rajat Verma to Imran Siddiqui  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball outside off, leans in and pushes to point"
+  1.3  Rajat Verma to Imran Siddiqui  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "the big hit for six, and it was a much-needed one. Verma bowls another legbreak outside off, but the length isn't as short - just a testing length. Siddiqui gets on top of it and puts away into the crowd over out near the boundary"
+  1.4  Rajat Verma to Imran Siddiqui  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a well-pitched ball just outside off, sent away to out near the boundary for a single"
+  1.5  Rajat Verma to Zaid Ansari  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "Verma bangs it in short and just about gets it to climb enough to beat the puts away, off the thigh pad. Green Park lose a review too!"
+  1.6  Rajat Verma to Zaid Ansari  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a testing length and outside off, sliced over the off side for a couple of runs. Wasn't timed but enough behind it to get them two"
+  2.1  Nitin Saxena to Imran Siddiqui  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "oh dear, this is just getting out of hand. Saxena went short with a change of pace and Sid was looking to puts away it over backward square. He gets an outside edge that goes into the gap between out near the boundary and down the ground for three"
+  2.2  Nitin Saxena to Zaid Ansari  [2 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a turning delivery, but this one isn't as sharp. Tucked away behind square for two"
+  2.3  Nitin Saxena to Zaid Ansari  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a well-pitched ball around off stump, defended towards the off side"
+  2.4  Nitin Saxena to Zaid Ansari  [4 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "oh dear! a testing length, swerves back in from outside off and lands around middle. A bit of a drag-down but the ball gets big enough to be worked away with ease through backward the leg side. The fielder was set up for four runs as well, but that's not how this game goes"
+  2.5  Nitin Saxena to Zaid Ansari  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a testing length just outside off, defended towards point"
+  2.6  Nitin Saxena to Zaid Ansari  [6 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "that's a flat six! Right in the slot outside off and that was hit with pure power. A clean movement of the blade as he smacked this over down the ground for a 79m six"
+  3.1  Abhay Tomar to Imran Siddiqui  [1 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "shorter, outside off and guided to out near the boundary for a run. Another over that ends with a single. A decent effort from Jat, who was on his toes"
+  3.2  Abhay Tomar to Zaid Ansari  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "sent away off the back leg, but straight to short the off side for a run. The ball was around fifth stump, and the bat face wasn't closed either"
+  3.3  Abhay Tomar to Zaid Ansari  [2 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "a testing length, punched to out near the boundary for a couple of runs. That was too easy for Abhay!"
+  3.4  Abhay Tomar to Zaid Ansari  [3 run(s)] [agent1:regex -> agent2:slm -> sanitize]
+    "that's a misfield from Dinesh Karthik. It was short and just outside off, Ansari cut hard and that took the edge for a couple of runs. Karthi at point gave it the chase but ended up dropping it in front of his chest"
+  3.5  Abhay Tomar to Imran Siddiqui  [WICKET] [agent1:regex -> agent2:slm -> sanitize -> filter:clean -> agent3:cohere_corrected]
+    "Tomar's delivery was too wide for Siddiqui to get under, causing him to hit his own stumps."
+    draft (pre-correction): "Tomar gets rid of Siddiqui. This was a good length and angled in, the line was outside off, but it was too wide for Siddiqui to get under it. He tried to cut it away but missed, got hit on the back leg and that's the end of Siddiqui"
+  3.6  Abhay Tomar to Faisal Qureshi  [0 run(s)] [agent1:cohere -> agent2:slm -> sanitize]
+    "a testing length, nips back in towards middle and leg. Qureshi tries to defend but ends up slicing it down the ground towards short the off side. There's a direct hit at the bowler's end!"
+
+=== QA SUMMARY ===
+Total balls processed: 156
+Agent 1 outcome source breakdown: {'regex': 102, 'cohere': 54}
+Wicket balls: 12 (dismissal types covered: ['bowled', 'caught', 'hit wicket', 'lbw', 'run out', 'stumped'])
+Wicket balls the non-LLM filter flagged: 0
+Agent 3 resolutions: {'cohere_corrected': 10, 'deterministic_fallback': 2}
+Suspiciously short commentary (<3 words): 0
+Flagged but never resolved by Agent 3 (should be 0 if pipeline wiring is correct): 0
+Wall time: 132.3s for 156 balls (0.85s/ball)

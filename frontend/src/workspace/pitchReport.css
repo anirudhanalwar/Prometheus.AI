@@ -1,0 +1,60 @@
+.pitch-report-page {
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 40px 24px 60px;
+  box-sizing: border-box;
+}
+
+.pitch-report-heading {
+  text-align: center;
+  max-width: 480px;
+}
+
+.pitch-report-heading h2 {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.pitch-report-heading p {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #888888;
+}
+
+.pitch-report-empty {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #888888;
+  font-size: 14px;
+}
+
+.pitch-report-empty-heading {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.pitch-report-error-text {
+  color: #ff6b6b;
+  max-width: 360px;
+  text-align: center;
+}
+
+.pitch-report-link {
+  color: #ffffff;
+  font-size: 13px;
+  text-decoration: underline;
+}
